@@ -1,0 +1,117 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learn Neuro Study Prep — a Canadian medical student neurology study app with free and Pro tiers."
+    />
+    <title>Learn Neuro Study Prep</title>
+    <link rel="stylesheet" href="{% static 'core/styles.css' %}" />
+  </head>
+  <body>
+    <nav class="app-topbar" aria-label="Primary Navigation">
+      <a class="app-brand" href="/preview">Learn Neuro</a>
+      <div class="app-topbar-links">
+        <a class="app-topbar-link is-current" href="/preview" aria-current="page">Preview</a>
+        <a class="app-topbar-link" href="/student">Student Portal</a>
+        <a class="app-topbar-link" href="/student#studentAuthCard">Student Login</a>
+      </div>
+    </nav>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Learn Neuro Study Prep</p>
+        <h1>Neurology study prep for Canadian and US med students</h1>
+        <p class="subhead">
+          A focused, clinically relevant platform for neurology exam readiness with immediate access to sample material and a seamless transition to your full learner workspace.
+        </p>
+        <ul class="hero-highlights">
+          <li>Curated for Canadian and US medical education pathways</li>
+          <li>Free-first preview with topic-level content checks before signup</li>
+          <li>Fast path from preview to secure student workspace</li>
+        </ul>
+        <div class="plan-switch">
+          <a class="btn btn-soft" href="/preview#studentPreviewLanding">Explore what students are seeing</a>
+          <a class="btn btn-primary" href="/student#studentAuthCard">Go to Student Portal</a>
+        </div>
+      </header>
+
+      <section class="card preview-landing" id="studentPreviewLanding">
+        <p class="eyebrow">Student Hook</p>
+        <h2>Explore core neurology modules before committing</h2>
+        <p class="small-note">
+          Preview the learning flow, check question style, and decide in seconds whether this format matches your study routine.
+        </p>
+        <div class="student-preview-badges">
+          <span class="mini-chip">Canada + US curriculum alignment</span>
+          <span class="mini-chip">Canvas-style topic preview</span>
+          <span class="mini-chip">One-click transition into prep</span>
+          <span class="mini-chip">Separate student and admin experiences</span>
+        </div>
+        <div class="preview-landing-grid">
+          <article class="preview-landing-card">
+            <h3>Sample learner experience</h3>
+            <p>See topic objectives and sample questions before any full account setup.</p>
+            <a href="/student#preview" class="btn btn-soft">Open Module Preview</a>
+          </article>
+          <article class="preview-landing-card">
+            <h3>Save your account</h3>
+            <p>Capture your details and continue into the dedicated student workspace.</p>
+            <a href="#studentLeadForm" class="btn btn-primary">Create free student account</a>
+          </article>
+          <article class="preview-landing-card">
+            <h3>Already a student?</h3>
+            <p>Sign in directly and continue from where you left off.</p>
+            <a href="/student#studentAuthCard" class="btn btn-soft">Student login</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="card card-tall preview-landing" id="studentLeadFormSection">
+        <p class="eyebrow">Build your study account</p>
+        <h2>Capture your profile to unlock full prep</h2>
+        <form id="studentLeadForm" class="student-lead-form">
+          <label>
+            Full name
+            <input id="leadName" type="text" placeholder="Dr. Jane Medical Student" required />
+          </label>
+          <label>
+            School
+            <input id="leadSchool" type="text" placeholder="University of Toronto" />
+          </label>
+          <label>
+            Region
+            <select id="leadRegion">
+              <option value="CA" selected>Canada</option>
+              <option value="US">United States</option>
+            </select>
+          </label>
+          <label>
+            Email
+            <input id="leadEmail" type="email" placeholder="student@school.edu" required />
+          </label>
+          <label>
+            Password (for first session)
+            <input id="leadPassword" type="password" minlength="6" placeholder="At least 6 characters" required />
+          </label>
+          <label>
+            Study goal
+            <textarea id="leadGoal" rows="3" placeholder="Preparing for USMLE Step 2 / MCC exams"></textarea>
+          </label>
+          <label class="password-toggle">
+            <input id="leadMarketingConsent" type="checkbox" checked />
+            Yes, send me updates on new neuro modules and mock exams.
+          </label>
+          <div class="admin-toolbar">
+            <button id="leadSubmit" class="btn btn-primary" type="submit">Create free account</button>
+            <button id="leadCaptureOnly" class="btn btn-soft" type="button">Just notify me</button>
+            <span id="leadMessage" class="small-note"></span>
+          </div>
+        </form>
+      </section>
+    </div>
+    <script src="{% static 'core/preview.js' %}" defer></script>
+  </body>
+</html>

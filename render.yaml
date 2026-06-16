@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: learn-neuro-study
+    env: python
+    plan: free
+    buildCommand: 'pip install -r requirements.txt && python3 manage.py collectstatic --noinput'
+    startCommand: 'gunicorn learn_neuro_project.wsgi:application'
+    envVars:
+      - key: DJANGO_DEBUG
+        value: 'false'
+      - key: SECRET_KEY
+        sync: false
+      - key: DJANGO_ALLOWED_HOSTS
+        value: '*'
+      - key: PORT
+        value: 5173

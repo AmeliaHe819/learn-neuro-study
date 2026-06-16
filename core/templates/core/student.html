@@ -1,0 +1,184 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learn Neuro Study Prep student workspace for modules, quiz, and progress tracking."
+    />
+    <title>Learn Neuro Student Portal</title>
+    <link rel="stylesheet" href="{% static 'core/styles.css' %}" />
+  </head>
+  <body>
+    <nav class="app-topbar" aria-label="Primary Navigation">
+      <a class="app-brand" href="/preview">Learn Neuro</a>
+      <div class="app-topbar-links">
+        <a class="app-topbar-link" href="/preview">Preview</a>
+        <a class="app-topbar-link is-current" href="/student" aria-current="page">Student Portal</a>
+        <a class="app-topbar-link" href="/student#studentAuthCard">Student Login</a>
+      </div>
+    </nav>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Learn Neuro Study Prep</p>
+        <h1>Neurology study workspace</h1>
+        <p class="subhead">
+          This is a student-only workspace. Sign in to unlock full modules, quizzes, and progress tracking.
+        </p>
+        <p class="admin-brief">Free-only preview mode is active for the current trial.</p>
+
+        <div class="plan-switch">
+          <div class="plan-chip-row">
+            <span id="planBadge" class="plan-chip plan-chip-free">Current plan: Free</span>
+            <button id="modeButton" class="btn btn-soft hidden" type="button">Try Pro</button>
+          </div>
+          <span id="modeLabel" class="mode-label">Mode: Free</span>
+          <button id="studentSignOut" class="btn btn-soft hidden" type="button">Sign out</button>
+        </div>
+        <p id="planHint" class="small-note">No US pro upgrade currently in this free test build.</p>
+      </header>
+
+      <section class="card" id="studentAuthCard">
+        <h2>Student Login</h2>
+        <p class="small-note">You can preview content first. Sign in to track completion and unlock timed prep sessions.</p>
+        <div id="studentAuthSignedOut" class="student-auth-form">
+          <label>
+            Email
+            <input id="studentEmail" type="email" placeholder="student@university.ca" />
+          </label>
+          <label>
+            Password
+            <input id="studentPassword" type="password" placeholder="••••••" />
+          </label>
+          <div class="student-auth-actions">
+            <button id="studentSignIn" class="btn btn-primary" type="button">Sign in to continue prep</button>
+          </div>
+          <p id="studentAuthMessage" class="small-note"></p>
+        </div>
+        <div id="studentAuthSignedIn" class="student-auth-status hidden">
+          Welcome back, <strong id="studentName"></strong> 👋
+          <span id="studentSessionNote">You can now start prep quizzes and track progress.</span>
+        </div>
+      </section>
+
+      <main class="grid">
+        <p class="section-divider-title">Student account: modules, quiz, and progress</p>
+        <p class="small-note auth-or-divider">
+          <span>Preview first:</span>
+          <a href="/preview#studentPreviewLanding" class="link-inline">Use sample previews</a>
+          <span class="dot-separator">•</span>
+            <a href="/student#studentAuthCard" class="link-inline">Sign in to unlock more</a>
+        </p>
+        <nav class="workspace-tabs" aria-label="Student workspace tabs" role="tablist">
+          <button class="workspace-tab is-active" data-workspace-tab="topics" type="button" role="tab" aria-selected="true" aria-controls="topicsPane">Modules</button>
+          <button class="workspace-tab" data-workspace-tab="preview" type="button" role="tab" aria-selected="false" aria-controls="previewPane">Module Preview</button>
+          <button class="workspace-tab" data-workspace-tab="quiz" type="button" role="tab" aria-selected="false" aria-controls="quizPane">Quick Quiz</button>
+          <button class="workspace-tab" data-workspace-tab="progress" type="button" role="tab" aria-selected="false" aria-controls="progressPane">Progress</button>
+          <button class="workspace-tab" data-workspace-tab="pricing" type="button" role="tab" aria-selected="false" aria-controls="pricingPane">Pricing</button>
+        </nav>
+
+        <section id="topicsPane" class="workspace-pane is-active" data-workspace-pane="topics" role="tabpanel" aria-hidden="false">
+          <section class="card">
+            <h2>Study Modules</h2>
+            <p>Open modules are available in Free. Pro unlocks in-depth cases, mnemonics, and advanced questions.</p>
+            <p class="small-note">Tip: tap Preview on a card to open a learner-style preview, then return here to sign in and start practice.</p>
+            <p id="topicNotice" class="small-note">Loading study material from backend...</p>
+            <p id="appMessage" class="small-note"></p>
+            <div id="topicGrid" class="topic-grid"></div>
+          </section>
+        </section>
+
+        <section id="previewPane" class="workspace-pane" data-workspace-pane="preview" role="tabpanel" aria-hidden="true">
+          <section class="card">
+            <h2>Module Preview + Start</h2>
+            <p id="previewHeadline" class="small-note">Choose a topic to preview first, then sign in to start a full prep session.</p>
+            <div id="topicPreviewShell" class="preview-shell">
+              <p class="note-box">No topic selected yet. Click <strong>Preview</strong> from a topic card.</p>
+            </div>
+            <div class="topic-preview-actions">
+              <button id="startFromPreview" class="btn btn-primary" type="button" disabled>Start this module</button>
+              <button id="markSelectedComplete" class="btn btn-soft" type="button" disabled>Mark complete</button>
+            </div>
+          </section>
+        </section>
+
+        <section id="quizPane" class="workspace-pane" data-workspace-pane="quiz" role="tabpanel" aria-hidden="true">
+          <section class="card">
+            <h2>Quick Quiz</h2>
+            <p>Sharpen recall with adaptive-style practice questions from available modules.</p>
+            <div class="quiz-controls">
+              <label for="regionFilter">Audience</label>
+              <select id="regionFilter">
+                <option value="all">Canada</option>
+                <option value="CA">Canadian students</option>
+              </select>
+              <label for="topicFilter">Topic</label>
+              <select id="topicFilter"></select>
+              <button id="setQuizTopic" class="btn btn-soft" type="button">Select for Practice</button>
+              <button id="startQuiz" class="btn" type="button">Generate 5 Questions</button>
+            </div>
+            <div id="quizArea" class="quiz-area"></div>
+            <div id="quizActions" class="quiz-actions hidden">
+              <button id="submitQuiz" class="btn btn-primary" type="button">Submit</button>
+              <button id="retakeQuiz" class="btn btn-soft" type="button">Retake</button>
+            </div>
+            <p id="quizResult" class="result-text"></p>
+          </section>
+        </section>
+
+        <section id="progressPane" class="workspace-pane" data-workspace-pane="progress" role="tabpanel" aria-hidden="true">
+          <section class="card">
+            <h2>Progress & Notes</h2>
+            <p>Track your streak, correct answers, and completed modules.</p>
+            <div class="progress-row">
+              <div class="pill">Completed modules: <strong id="completedCount">0</strong></div>
+              <div class="pill">Questions right: <strong id="correctCount">0</strong></div>
+              <div class="pill">Current streak: <strong id="streakCount">0</strong></div>
+            </div>
+            <div class="note-box">
+              <h3>Study Reminder</h3>
+              <ul>
+                  <li>Canadian students: map to MCC readiness and OSCE communication checkpoints.</li>
+              </ul>
+            </div>
+          </section>
+        </section>
+
+        <section id="pricingPane" class="workspace-pane" data-workspace-pane="pricing" role="tabpanel" aria-hidden="true">
+          <section class="card">
+            <h2>Pricing</h2>
+            <p class="small-note">This build is running Free-only for student market testing.</p>
+            <div class="pricing">
+              <article class="price-card">
+                <h3>Free</h3>
+                <p class="price">$0</p>
+                <ul>
+                  <li>Core neuro modules</li>
+                  <li>Basic quiz generator (mixed set)</li>
+                  <li>Local progress tracking</li>
+                </ul>
+              </article>
+              <article class="price-card featured hidden" id="proPriceCard">
+                <h3>Pro</h3>
+                <p class="price">US $9.99 / month</p>
+                <p class="price">CA $12.99 / month</p>
+                <ul>
+                  <li>All modules + mnemonics</li>
+                  <li>Case-vignette sets</li>
+                  <li>Adaptive review + revision calendar</li>
+                  <li>MCC + OSCE-oriented question sets</li>
+                  <li>Priority support</li>
+                </ul>
+                <button id="unlockPro" class="btn btn-primary hidden" type="button">Unlock Pro</button>
+              </article>
+            </div>
+            <p class="small-note">No payments are configured yet in this demo version.</p>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="{% static 'core/app.js' %}" defer></script>
+  </body>
+</html>

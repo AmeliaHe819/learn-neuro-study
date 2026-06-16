@@ -1,0 +1,346 @@
+{
+  "topics": [
+    {
+      "id": "motor",
+      "title": "Motor Tracts & Lesions",
+      "level": "core",
+      "access": "free",
+      "audiences": ["US", "CA"],
+      "points": [
+        "UMN vs LMN patterns",
+        "Bradykinesia and rigidity basics",
+        "Corticospinal lesion localization"
+      ],
+      "qna": [
+        {
+          "q": "A 52-year-old has increased tone, hyperreflexia, and Babinski sign. Likely lesion class?",
+          "o": [
+            "Lower motor neuron",
+            "Upper motor neuron",
+            "Peripheral neuropathy",
+            "Autonomic dysfunction"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Spastic paresis with extensor plantar response is due to lesion in which tract?",
+          "o": [
+            "Posterior column",
+            "Corticospinal tract",
+            "Spinocerebellar tract",
+            "Vestibulospinal tract"
+          ],
+          "a": 1
+        },
+        {
+          "q": "UMN findings usually spare which function at lesion level?",
+          "o": [
+            "Reflexes",
+            "Tone",
+            "Cortical facial weakness",
+            "Bladder control"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "headache",
+      "title": "Headache & Neuro-emergencies",
+      "level": "core",
+      "access": "free",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Red flags for SAH and meningitis",
+        "Thunderclap vs primary headache",
+        "First-line ED evaluation sequence"
+      ],
+      "qna": [
+        {
+          "q": "Worst headache of life with neck stiffness and photophobia suggests:",
+          "o": [
+            "Migraine aura",
+            "Subarachnoid hemorrhage",
+            "Tension headache",
+            "Trigeminal neuralgia"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is the first imaging for suspected thunderclap headache?",
+          "o": [
+            "MRI brain",
+            "Non-contrast CT head",
+            "PET scan",
+            "Carotid US only"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Meningeal signs plus fever and neck stiffness require:",
+          "o": [
+            "Reassurance",
+            "Delay until LP next week",
+            "Urgent neurological emergency pathway",
+            "Outpatient f/u"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "stroke",
+      "title": "Stroke & TIA Essentials",
+      "level": "pro",
+      "access": "pro",
+      "audiences": ["US", "CA"],
+      "points": [
+        "NIHSS interpretation",
+        "Mechanical thrombectomy windows",
+        "Common mimics in young patients"
+      ],
+      "qna": [
+        {
+          "q": "Patient with right-sided weakness and aphasia presents in 90 minutes. Best acute step is:",
+          "o": [
+            "Observe",
+            "Urgent CT then alteplase evaluation",
+            "Sedation trial",
+            "MRI only day later"
+          ],
+          "a": 1
+        },
+        {
+          "q": "A key difference between TIA and stroke is usually:",
+          "o": [
+            "MRI always negative",
+            "Stroke has persistent deficits",
+            "TIA has structural lesions only",
+            "TIA always has headache"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "seizure-us-ca",
+      "title": "Seizure First Aid (USMLE + MCC style)",
+      "level": "core",
+      "access": "free",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Differentiate provoked vs unprovoked seizures",
+        "Status epilepticus timing and medication sequence",
+        "Return-to-activity and counseling basics"
+      ],
+      "qna": [
+        {
+          "q": "A patient has generalized tonic-clonic seizure for 4 minutes and continues to seize for 7 minutes. Best immediate sequence is:",
+          "o": [
+            "Observe and reassure",
+            "Give oral phenytoin",
+            "Give IV benzodiazepine then IV fosphenytoin/levetiracetam",
+            "Give haloperidol only"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which history point most strongly suggests subclinical hyponatremia as a seizure trigger?",
+          "o": [
+            "Prodrome of ringing ears",
+            "Vomiting, confusion, and recent ecstasy use",
+            "Seizure only during sleep",
+            "Unilateral Babinski"
+          ],
+          "a": 1
+        },
+        {
+          "q": "For a first-time unprovoked seizure, the highest-yield initial workup is:",
+          "o": [
+            "Psych eval only",
+            "MRI brain + EEG",
+            "Lumbar puncture in all patients",
+            "No tests if seizure resolves"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "us-canada-approach",
+      "title": "Approach to Neurologic Complaints: USMLE and MCC Framing",
+      "level": "core",
+      "access": "free",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Presenting symptom framework for exam and diagnosis",
+        "Localization using history and neuro exam",
+        "Communication language for US and Canadian style viva/OSCE questions"
+      ],
+      "qna": [
+        {
+          "q": "A student evaluates a new headache case. Which first step is most exam-viva safe on both exams?",
+          "o": [
+            "Immediate advanced antibody testing",
+            "History red flags: sudden onset, focal deficits, meningism, immune suppression",
+            "Give prophylaxis before exam",
+            "Dismiss as anxiety"
+          ],
+          "a": 1
+        },
+        {
+          "q": "A neuro complaint with diplopia, dysarthria, and ataxia in a young adult most strongly localizes to:",
+          "o": [
+            "Frontal lobe",
+            "Cervical cord",
+            "Brainstem",
+            "Peripheral nerve"
+          ],
+          "a": 2
+        },
+        {
+          "q": "For Canadian-style OSCE communication, which statement is most important after ruling out emergencies?",
+          "o": [
+            "Minimize discussion to save time",
+            "Use shared decision making and explain warning signs",
+            "Focus only on one diagnosis",
+            "Avoid prognosis details"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+           "id": "cns-localization",
+      "title": "CNS Lesion Localization & Mnemonics",
+      "level": "pro",
+      "access": "pro",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Hemiparesis pattern matching",
+        "Cortical vs subcortical syndromes",
+        "Sensory level and tract interpretation"
+      ],
+      "qna": [
+        {
+          "q": "Right homonymous hemianopia with left-sided hemiparesis usually suggests lesion in:",
+          "o": [
+            "Brainstem",
+            "Right ACA territory",
+            "Left MCA territory",
+            "Left posterior cerebral territory"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Crossed hemiparesis (ipsilateral CN deficit + contralateral body weakness) indicates:",
+          "o": [
+            "Cervical radiculopathy",
+            "Brainstem lesion",
+            "Cerebellar infarct",
+            "Peripheral neuropathy"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Bilateral Babinski with normal motor tone most strongly points toward:",
+          "o": [
+            "Peripheral neuropathy",
+            "Upper motor neuron pathway involvement",
+            "Cranial nerve palsy",
+            "Myasthenia gravis"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "movement-us-canada",
+      "title": "Movement Disorders (US + Canada exam emphasis)",
+      "level": "advanced",
+      "access": "pro",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Parkinsonism differential",
+        "Rigidity, tremor and postural instability",
+        "Drug-induced parkinsonism and emergency referral thresholds"
+      ],
+      "qna": [
+        {
+          "q": "A resting tremor, cogwheel rigidity, and shuffling gait with resting mask-like facies most commonly suggests:",
+          "o": [
+            "Essential tremor",
+            "Parkinson disease",
+            "Cerebellar ataxia",
+            "Essential vocal cord dysfunction"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which medication is most likely to cause antipsychotic-induced parkinsonism?",
+          "o": [
+            "Lithium",
+            "Haloperidol",
+            "Acetazolamide",
+            "Atenolol"
+          ],
+          "a": 1
+        },
+        {
+          "q": "A patient with Huntington-like chorea should first be screened with:",
+          "o": [
+            "Vitamin D",
+            "Huntingtin testing context/history and differential neurobehavioral review",
+            "Urinalysis only",
+            "Spirometry"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "ms-demylinating-canada",
+      "title": "Demyelinating Disease: NBME and MCC Essentials",
+      "level": "core",
+      "access": "free",
+      "audiences": ["US", "CA"],
+      "points": [
+        "Optic neuritis and dissemination in space/time",
+        "Relapse management and steroids",
+        "Long-term counseling and diagnosis anchors"
+      ],
+      "qna": [
+        {
+          "q": "A 25-year-old with unilateral painful eye pain and vision loss most strongly suggests:",
+          "o": [
+            "Myasthenia gravis",
+            "Optic neuritis",
+            "Retinal detachment",
+            "Cranial nerve III palsy only"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Initial relapse treatment for clear demyelinating flare is usually:",
+          "o": [
+            "No treatment",
+            "High-dose corticosteroids if no contraindications",
+            "Urgent spinal fixation",
+            "Low-dose paracetamol only"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which MRI clue best supports MS over mimics in exam questions?",
+          "o": [
+            "Single lesion only in deep gray",
+            "Dissemination in space and time",
+            "Only brainstem atrophy",
+            "No white matter lesions"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ]
+}
